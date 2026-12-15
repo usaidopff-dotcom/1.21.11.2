@@ -45,7 +45,7 @@ public class BoneBot implements ClientModInitializer {
 
     private void say(Minecraft mc, String s) {
         System.out.println("[BoneBot] " + s);
-        if (mc.player != null) mc.player.sendSystemMessage(Component.literal("[BoneBot] " + s));
+        if (mc.player != null) mc.player.displayClientMessage(Component.literal("[BoneBot] " + s), false);
     }
 
     private void click(Minecraft mc, AbstractContainerMenu m, int slot, ClickType type) {
